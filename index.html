@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2026 → 2027 | New Year Card</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="stage" id="stage">
+    <!-- Realistic Fireworks Canvas -->
+    <canvas id="fireworks"></canvas>
+
+    <!-- Full-screen White Wash Transition -->
+    <div class="white-wash" id="whiteWash"></div>
+
+    <!-- Phase 1: 2026 + Angel-like Green Dot falling from top -->
+    <section class="phase phase-2026" id="phase2026">
+      <div class="year-2026" id="year2026">2026</div>
+      <div class="angel-trigger-wrap" id="angelWrap">
+        <div class="angel-halo"></div>
+        <button
+          class="green-angel-btn"
+          id="greenBtn"
+          type="button"
+          aria-label="Enter 2027"
+          title="Tap to enter 2027"
+        ></button>
+        <span class="tap-note">tap the light</span>
+      </div>
+    </section>
+
+    <!-- Phase 2: Happy New Year -> 2027 -> Motivational Lines -->
+    <section class="phase phase-2027" id="phase2027" aria-live="polite">
+      <p class="eyebrow" id="eyebrow">A NEW CHAPTER</p>
+      <h1 class="happy-heading" id="happyHeading"></h1>
+      <div class="year-2027" id="year2027">2027</div>
+
+      <div class="quotes" id="quotes">
+        <p class="quote">Discipline outlasts mood. Keep showing up.</p>
+        <p class="quote">Every quiet morning you build today pays off later.</p>
+        <p class="quote">You don't need noise to win — just direction and patience.</p>
+      </div>
+
+      <button class="replay-btn" id="replayBtn" type="button">Replay</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
